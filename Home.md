@@ -6,3 +6,4 @@
 4. mybatis 1.1.1
 5. redis
 6. docker
+7. MongoDB
